@@ -1,0 +1,187 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: #ff4c68;
+}
+.navbar-nav .nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 15px;
+}
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background: #ff4c68;
+  color: white;
+  padding: 80px 20px;
+}
+.hero p {
+  font-size: 2rem;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+.hero .btn {
+  margin: 10px;
+}
+
+.phone-frame {
+    width: 150px;
+    height: 250px;
+    background: white;
+    border-radius: 20px;
+    position: absolute;
+    right: 50px; /* chỉnh vị trí */
+    top: 50px;
+    overflow: hidden; /* quan trọng để cắt phần dư */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: rotate(10deg); /* nghiêng toàn khung */
+}
+
+.phone-frame img {
+    width: 100%;
+    height: auto;
+}
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+.features div {
+  max-width: 250px;
+  margin-bottom: 20px;
+}
+.features i {
+  font-size: 40px;
+  color: #ff4c68;
+  margin-bottom: 10px;
+}
+.features h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.features p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Bottom Pink Section */
+.bottom-section {
+  background: #ff4c68;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+.bottom-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.bottom-section p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.bottom-section .btn {
+  margin: 10px;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+body {
+    font-family: Arial, sans-serif; /* Có thể thay bằng 'Roboto', sans-serif nếu dùng Google Fonts */
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pricing h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.pricing p {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px 20px;
+    width: 280px;
+    transition: transform 0.3s;
+    text-align: center;
+    box-shadow: #333;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.card li {
+    margin: 8px 0;
+}
+
+.card button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.card button:hover {
+    background: #ff69b4;
+}
